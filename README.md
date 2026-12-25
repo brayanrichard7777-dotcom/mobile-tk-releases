@@ -19,6 +19,8 @@ os dados do app (Debian, arquivos e configurações).
 
 ## Notas das versões (correções)
 
+Histórico completo e detalhado: [CHANGELOG.md](CHANGELOG.md).
+
 ### 1.2 (build 1200)
 
 - Pacote visual 1.2: diálogos viram bottom sheets, abas em chip, fio accent sob
