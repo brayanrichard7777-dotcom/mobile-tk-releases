@@ -19,6 +19,22 @@ os dados do app (Debian, arquivos e configurações).
 
 ## Notas das versões (correções)
 
+### 1.2 (build 1200)
+
+- Pacote visual 1.2: diálogos viram bottom sheets, abas em chip, fio accent sob
+  o cabeçalho e bolha COPIAR na barra auxiliar; "+ NOVA" arredondada, alvos de
+  toque de 48 dp, contraste AA nos 6 temas e piso tipográfico 12/13 sp.
+- LOJA: catálogo completo (372 ferramentas) com ícones; corrigida a loja vazia.
+- Painel SESSÕES: troca de sessão e STOP com controle nativo da TUI (plugin
+  `mtk-control`, com fallback automático).
+- Sessão de IA preservada ao voltar do segundo plano e teclado com
+  composição/acentos (IME).
+- Motor opencode 2.4.4 nativo em bionic (`libmtk_engine.so`) incluído no APK:
+  experimental, desligado por padrão (sem opção na interface); o fluxo
+  Debian/proot continua o mesmo.
+- Conhecido: o motor nativo ainda não cobre sessões com diretório
+  `/home/<usuário>` (mapeamento proot <-> nativo pendente).
+
 ### 1.1.5 (build 1105)
 
 - Cabeçalho da interface mostra `MOBILE TOOLKIT v1.1`; o atalho da conta do
